@@ -56,7 +56,7 @@ body {
     padding: 10px;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    width: 1000px;
+    width: 800px;
     gap: 3rem;
     align-items: center;
     max-width: 1100px;
@@ -67,12 +67,70 @@ body {
 }
 
 .profile {
-    height: 200px;
+    height: 300px;
     /* border: 5px solid black; */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
     border-radius: 50%;
     transition: transform 0.3s ease;
 }
 
 .profile:hover {
-    transform: scale(1.03);
+    transform: scale(1.05);
+}
+
+.intro {
+    font-weight: 400;
+}
+
+.name {
+    font-weight: 600;
+}
+
+.tags {
+    display: flex;
+    justify-content: center;
+}
+
+ul {
+  display: flex;
+  gap: 30px;       
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+li {
+    font-size: 1.4rem;
+}
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.scroll-indicator i {
+  font-size: 34px;
+  animation: bounceDown 2s infinite;
+}
+
+@keyframes bounceDown {
+  0% {
+    transform: translateY(0);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translateY(12px);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 0.7;
+  }
+}
+
+.hero {
+  min-height: 90vh;
+  position: relative; 
 }
