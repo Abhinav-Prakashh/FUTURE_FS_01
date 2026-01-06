@@ -24,7 +24,7 @@ body {
     padding: 10px;
     display: flex;
     justify-content: space-between;
-    height: 35px;
+    height: 60px;
     align-items: center;
     background-color: white;
 }
@@ -34,12 +34,20 @@ body {
     gap: 15px;
 }
 
+.left {
+  margin-left: 10px;
+}
 
 .resume {
     padding: 5px;
     border-radius: 10px;
     cursor: pointer;
     background-color: #f7f7f7;
+    transition: transform 0.3s ease;
+}
+
+.resume:hover {
+    transform: scale(1.05);
 }
 
 .menu {
@@ -49,10 +57,15 @@ body {
     padding: 5px;
     border-radius: 10px;
     background-color: black;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+}
+
+.menu:hover {
+    transform: scale(1.03);
 }
 
 .hero-section {
-    /* border: 2px solid black; */
     padding: 10px;
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -62,13 +75,10 @@ body {
     max-width: 1100px;
     margin: 0 auto;
     padding: 4rem 2rem;
-    /* display: flex;
-    justify-content: center; */
 }
 
 .profile {
     height: 300px;
-    /* border: 5px solid black; */
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
     border-radius: 50%;
     transition: transform 0.3s ease;
@@ -80,6 +90,10 @@ body {
 
 .intro {
     font-weight: 400;
+}
+
+.Me {
+  width: 500px;
 }
 
 .name {
@@ -95,7 +109,7 @@ ul {
   display: flex;
   gap: 30px;       
   list-style: none;
-  padding: 0;
+  padding: 10px;
   margin: 0;
 }
 
@@ -133,4 +147,71 @@ li {
 .hero {
   min-height: 90vh;
   position: relative; 
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 800px;
+  gap: 3rem;
+  align-items: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  max-width: 900px;
+  margin-top: 3rem;
+}
+
+.skill-grid {
+  width: 140px;
+  height: 140px;
+  margin: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+  font-size: 3.5rem;
+  transition: transform 0.3s ease;
+}
+
+.skill-grid:hover {
+  transform: translateY(-6px);
+}
+
+
+.my-skills {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.fa-html5 { color: #e34f26; }
+.fa-css3-alt { color: #1572b6; }
+.fa-js { color: #f7df1e; }
+.fa-node-js { color: #339933; }
+.fa-bootstrap { color: #7952b3; }
+
+.skill-grid img {
+  height: 3.5rem;
+}
+
+.skill-grid img,
+.skill-grid i {
+  transition: transform 0.3s ease;
+}
+
+.skill-grid:hover img,
+.skill-grid:hover i {
+  transform: scale(1.1);
 }
