@@ -37,7 +37,7 @@ app.get("/", (req, res) => {
 
 app.post("/api/contact", (req, res) => {
   const { name, email, message } = req.body;
-
+  console.log("Form data received:", req.body);
   if (!name || !email || !message) {
     return res.status(400).json({ message: "All fields required" });
   }
