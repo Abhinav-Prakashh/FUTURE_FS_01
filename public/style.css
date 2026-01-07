@@ -303,3 +303,7 @@ textarea:focus {
   align-items: center;
   margin-bottom: 1.5rem;
 }
+
+.end{
+  font-size: 0.8rem;
+}
