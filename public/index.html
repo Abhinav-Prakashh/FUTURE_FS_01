@@ -32,13 +32,20 @@
     />
   </head>
   <body>
-    <div class="navbar">
-      <div class="name left">Abhinav Prakash</div>
-      <div class="right">
-        <div class="resume">My resume</div>
-        <div class="menu">Menu <i class="fa-solid fa-list"></i></div>
+    <header>
+      <div class="navbar">
+        <div class="name left">Abhinav Prakash</div>
+        <div class="right">
+          <div class="resume">
+            <a
+              href="https://docs.google.com/document/d/1zzdXQ2up11iOlJHTvOkDVSeoFNgnKsfHXeP07q9TBI0/edit?usp=sharing"
+              target="_blank"
+              >My resume</a
+            >
+          </div>
+        </div>
       </div>
-    </div>
+    </header>
     <section class="hero">
       <div class="hero-section">
         <img
@@ -51,6 +58,14 @@
           <h1 class="intro">Hi I'm</h1>
           <h1 class="name">Abhinav Prakash</h1>
           <p>Full stack developer and Creative Learner</p>
+          <a href="https://github.com/Abhinav-Prakashh" target="_blank"
+            ><i class="fa-brands fa-github"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/abhinav-prakashh/"
+            target="_blank"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
         </div>
       </div>
       <div class="tags">
@@ -121,13 +136,39 @@
       <form id="contact-form">
         <input type="text" name="name" placeholder="Your Name" required />
         <input type="email" name="email" placeholder="Your Email" required />
-        <textarea name="message" placeholder="Your Message" required></textarea>
+        <textarea
+          name="message"
+          placeholder="Your Message..."
+          required
+        ></textarea>
 
         <button type="submit" class="submit">Send Message</button>
       </form>
 
       <p id="formStatus"></p>
     </section>
+    <footer>
+      <section id="footer-box">
+        <div class="footer">
+          <h3 class="footer-head">Connect With Me</h3>
+          <div class="links">
+            <a href="https://github.com/Abhinav-Prakashh" target="_blank"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a
+              href="https://www.linkedin.com/in/abhinav-prakashh/"
+              target="_blank"
+              ><i class="fa-brands fa-linkedin"></i
+            ></a>
+            <a href="mailto:abhinavprakash355@gmail.com"
+              ><i class="fa-solid fa-envelope"></i
+            ></a>
+          </div>
+          <p>© 2026 Abhinav Prakash. All rights reserved.</p>
+          <p>Built with &#10084;&#65039; using HTML, CSS & JavaScript</p>
+        </div>
+      </section>
+    </footer>
     <script src="/js/main.js"></script>
     <script src="/js/form.js"></script>
   </body>

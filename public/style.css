@@ -31,7 +31,7 @@ body {
 
 .right {
     display: flex;
-    gap: 15px;
+    margin-right: 15px;
 }
 
 .left {
@@ -39,7 +39,7 @@ body {
 }
 
 .resume {
-    padding: 5px;
+    padding: 10px;
     border-radius: 10px;
     cursor: pointer;
     background-color: #f7f7f7;
@@ -50,19 +50,9 @@ body {
     transform: scale(1.05);
 }
 
-.menu {
-    color: white;
-    cursor: pointer;
-    border: 2px solid black;
-    padding: 5px;
-    border-radius: 10px;
-    background-color: black;
-    margin-right: 10px;
-    transition: transform 0.3s ease;
-}
-
-.menu:hover {
-    transform: scale(1.03);
+.resume a {
+  text-decoration: none;
+  color: black;
 }
 
 .hero-section {
@@ -97,7 +87,28 @@ body {
 }
 
 .name {
-    font-weight: 600;
+  font-weight: 600;
+}
+
+.fa-github, .fa-linkedin, .fa-envelope{
+  font-size: 2rem;
+  margin: 10px;
+  transition: transform 0.3s ease;
+  color: black;
+}
+
+.fa-github:hover {
+  transform: scale(1.2);
+}
+
+.fa-linkedin:hover {
+  transform: scale(1.2);
+  color: #0A66C2;
+}
+
+.fa-envelope:hover {
+  transform: scale(1.2);
+  color: #fff;
 }
 
 .tags {
@@ -107,7 +118,9 @@ body {
 
 ul {
   display: flex;
-  gap: 30px;       
+  width: 700px;
+  justify-content: space-between;
+  gap: 40px;       
   list-style: none;
   padding: 10px;
   margin: 0;
@@ -260,4 +273,27 @@ textarea:focus {
   width: 300px;
   border-radius: 10px;
   padding: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.submit:hover {
+  transform: scale(1.05);
+}
+
+.footer {
+  height: 250px;
+  width: 100%;
+  background-color: #a0dcd6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2.5rem;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
 }
