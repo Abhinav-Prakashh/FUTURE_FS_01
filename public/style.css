@@ -32,13 +32,14 @@ body {
 .right {
     display: flex;
     margin-right: 15px;
+    gap: 1rem;
 }
 
 .left {
   margin-left: 10px;
 }
 
-.resume {
+.resume, .projects {
     padding: 10px;
     border-radius: 10px;
     cursor: pointer;
@@ -46,11 +47,11 @@ body {
     transition: transform 0.3s ease;
 }
 
-.resume:hover {
+.resume:hover , .projects:hover {
     transform: scale(1.05);
 }
 
-.resume a {
+.resume a , .projects a{
   text-decoration: none;
   color: black;
 }
